@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🔬 ResearchMate AI
 
 ResearchMate AI is a research-paper assistant that lets users upload PDF papers, chat with them, summarize studies, compare papers, and explore potential research gaps using grounded Retrieval-Augmented Generation (RAG).
@@ -97,3 +98,6 @@ This MVP extracts text from normal PDFs. Scanned/image-only PDFs need OCR, which
 - RAG evaluation metrics
 - FastAPI backend
 - Docker deployment
+=======
+# ResearchMate_AI
+>>>>>>> c18e84a1276c170149bb5a989b8a0aece9857299
